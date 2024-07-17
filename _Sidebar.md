@@ -1,5 +1,5 @@
 1. [Introduzione](introduzione)
-2. [Cos'è il CAN Bus](cosè-il-can-bus)
+2. [Cos'è il CAN Bus]
 3. [Specifiche di progetto](specifiche-di-progetto)
 4. [Hardware Utilizzato](hardware-utilizzato)
 5. [Software Utilizzato](software-utilizzato)
