@@ -1,9 +1,9 @@
-1. [Introduzione](introduzione)
+1. [[Introduzione]]
 2. [[Cos'è il CAN Bus]]
-3. [Specifiche di progetto](specifiche-di-progetto)
-4. [Hardware Utilizzato](hardware-utilizzato)
-5. [Software Utilizzato](software-utilizzato)
-6. [Installazione e Configurazione](installazione-e-configurazione)
-7. [Spiegazione del Codice](spiegazione-del-codice)
-8. [Risultati dei test](risultati-dei-test)
-9. [Crediti](crediti)
+3. [[Specifiche di progetto]]
+4. [[Hardware Utilizzato]]
+5. [[Software Utilizzato]]
+6. [[Installazione e Configurazione]]
+7. [[Spiegazione del Codice]]
+8. [[Risultati dei test]]
+9. [[Crediti]]
