@@ -1,0 +1,1 @@
+# Implementazione di un CAN bus per ricezione ed invio dati a due inverter (e motori) per una vettura di Formula SAE
