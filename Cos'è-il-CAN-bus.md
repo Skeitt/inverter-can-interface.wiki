@@ -1,5 +1,3 @@
-## Cos'è il CAN Bus
-
 Il CAN bus (Controller Area Network) è un protocollo di comunicazione molto robusto utilizzato principalmente nei veicoli e nei sistemi industriali per permettere ai vari dispositivi di comunicare tra loro senza un entità centrale.
 
 ### Vantaggi del CAN bus
