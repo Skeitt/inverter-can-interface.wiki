@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Durante la fase di testing è stata disconnessa una scheda dall'alimentazione (e quindi dal can bus) poichè danneggiata. Perciò sono presenti solamente le letture dell'inverter con NODE ADDRESS 1
+
 Per quanto riguarda i test che sono stati effettuati sono principalmente 2:
 - test sulla corretta ricezione del valore di velocità presente negli actual_values_1
 - test sulla corretta ricezione del valore di temperatura dei motori presente negli actual_values_2
