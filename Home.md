@@ -1,9 +1,1 @@
-1. [[Introduzione]]
-2. [[Cos'è il CAN Bus]]
-3. [[Specifiche di progetto]]
-4. [[Hardware Utilizzato]]
-5. [[Software Utilizzato]]
-6. [[Installazione e Configurazione]]
-7. [[Spiegazione del Codice]]
-8. [[Risultati dei test]]
-9. [[Crediti]]
+inverter-can-interface
